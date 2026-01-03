@@ -13,6 +13,26 @@
         </ul>
       </nav>
     </header>
-    <main></main>
+    <main>
+      <form action="https://google.com/search">
+        <div class="query">
+          <label for="all">all these words:</label>
+          <input type="text" name="as_q" id="all" />
+        </div>
+        <div class="query">
+          <label for="exact">this exact word or phrase:</label>
+          <input type="text" name="as_epq" id="exact" />
+        </div>
+        <div class="query">
+          <label for="any">any of these words:</label>
+          <input type="text" name="as_oq" id="any" />
+        </div>
+        <div class="query">
+          <label for="none">none of these words:</label>
+          <input type="text" name="as_eq" id="none" />
+        </div>
+        <input type="submit" value="Advanced search">
+      </form>
+    </main>
   </body>
 </html>
