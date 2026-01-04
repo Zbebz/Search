@@ -4,6 +4,8 @@
     font-size: 13px;
 }
 
+
+
 * {
   font-family: "Google Sans", sans-serif;
 }
@@ -36,10 +38,37 @@ a:visited {
     position: absolute;
     top: 0;
     right: 0;
-    height: 100vh;
-    width: 100vw;
+    height: 100dvh;
+    width: 100dvw;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
+}
+
+/* FIXME: search bar width and height */
+
+#searchbar {
+    display: flex;
+    justify-content: center;
+    box-sizing: border-box;
+    padding: 0px 10px;
+    margin: 10px;
+    border: 1px solid #dfe1e5;
+    border-radius: 100px;
+}
+
+#searchbar input {
+    background-color: transparent;
+    border: none;
+    box-shadow: none;
+    padding: 0;
+    height: 5vh;
+    max-height: 10rem;
+    width: 35vw;
+    min-width: 22rem;
+}
+
+#searchbar input:focus {
+    outline: none;
 }
