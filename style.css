@@ -1,3 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap');
+
+:root {
+    font-size: 13px;
+}
+
 * {
   font-family: "Google Sans", sans-serif;
+}
+
+nav {
+  text-align: right;
+}
+
+nav li {
+  display: inline;
+  padding-right: 15px;
+  font-size: 13px;
+}
+
+a {
+    text-decoration: none;
+}
+
+a:visited {
+    color: initial;
 }
