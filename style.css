@@ -50,12 +50,11 @@ a:hover {
     align-items: center;
 }
 
-/* TODO: Button Css */
-
 #searchbar {
     display: flex;
     justify-content: center;
     box-sizing: border-box;
+    box-shadow: 0 0 3px #dfe1e5;
     padding: 0px 15px;
     margin: 10px;
     border: 1px solid #dfe1e5;
@@ -69,7 +68,7 @@ a:hover {
     box-shadow: none;
     padding: 0;
     height: 45px;
-    width: 500px;
+    width: 650px;
     font-size: calc(1rem + 2px);
 }
 
@@ -77,12 +76,46 @@ a:hover {
     outline: none;
 }
 
-#buttons input{
-    border: none;
+#buttons input {
     border-radius: 10px;
+    background-color: #f0f0f0;
+    color: #1a1a1a;
+}
+
+#buttons input, #adv_b{
+    border: none;
     height: 35px;
     padding: 0 15px;
     margin: 20px 3px;
-    background-color: #f0f0f0;
-    color: #1a1a1a;
+}
+
+#advanced {
+    width: fit-content;
+    position: relative;
+}
+
+.query {
+    display: flex;
+    width: 480px;
+    justify-content: space-between;
+    margin-bottom: 5px;
+    max-width: 50vw;
+}
+
+.query label {
+    margin-right: 10px;
+}
+
+.query input {
+    width: 300px;
+    max-width: 50vw;
+}
+
+#adv_b {
+    background-color: #2960d7;
+    color: #f0f0f0;
+    border-radius: 3px;
+    position: absolute;
+    right: 0px;
+    margin: 10px 0px;
 }

@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css" />
     <title>Advanced</title>
   </head>
   <body>
@@ -16,23 +16,36 @@
     </header>
     <main>
       <form action="https://google.com/search" id="advanced" role="search">
-        <div class="query">
-          <label for="all">all these words:</label>
-          <input type="search" name="as_q" id="all" />
-        </div>
-        <div class="query">
-          <label for="exact">this exact word or phrase:</label>
-          <input type="search" name="as_epq" id="exact" />
-        </div>
-        <div class="query">
-          <label for="any">any of these words:</label>
-          <input type="search" name="as_oq" id="any" />
-        </div>
-        <div class="query">
-          <label for="none">none of these words:</label>
-          <input type="search" name="as_eq" id="none" />
-        </div>
-        <input type="submit" value="Advanced search">
+          <!-- <div id="labels">
+            <label for="all">all these words:</label>
+            <label for="exact">this exact word or phrase:</label>
+            <label for="any">any of these words:</label>
+            <label for="none">none of these words:</label>
+          </div>
+          <div id="querys">
+            <input type="text" name="as_q" id="all" />
+            <input type="text" name="as_epq" id="exact" />
+            <input type="text" name="as_oq" id="any" />
+            <input type="text" name="as_eq" id="none" />
+          </div> -->
+          <h3>Find pages with...</h3>
+          <div class="query">
+            <label for="all">all these words:</label>
+            <input type="text" name="as_q" id="all" />
+          </div>
+          <div class="query">
+            <label for="exact">this exact word or phrase:</label>
+            <input type="text" name="as_epq" id="exact" />
+          </div>
+          <div class="query">
+            <label for="any">any of these words:</label>
+            <input type="text" name="as_oq" id="any" />
+          </div>
+          <div class="query">
+            <label for="none">none of these words:</label>
+            <input type="text" name="as_eq" id="none" />
+          </div>
+        <input id="adv_b" type="submit" value="Advanced search" />
       </form>
     </main>
   </body>
